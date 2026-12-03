@@ -2,7 +2,7 @@
   "$meta": {
     "schema_version": 1,
     "name": "mohobot-plugin-index",
-    "updated_at": "2026-11-21"
+    "updated_at": "2026-12-03"
   },
   "plugins": {
     "CarefreeSongs712/relationship": {
@@ -229,6 +229,27 @@
         "fun"
       ],
       "updated_at": "2026-11-21"
+    },
+    "w-sli/omnidraw": {
+      "author": "w-sli",
+      "name": "omnidraw",
+      "display_name": "万象画卷（Mohobot）",
+      "version": "0.1.4",
+      "description": "文生图、图生图、GIF、视频与人设自拍的 Mohobot 适配插件",
+      "repo": "https://github.com/w-sli/mohobot-plugin-omnidraw",
+      "download_url": "https://github.com/w-sli/mohobot-plugin-omnidraw/releases/download/v0.1.4/omnidraw-0.1.4.zip",
+      "sha256": "4ea79e0dd3645e4d6c4964a2d5df2355c6031cb5c6d9071b341dda7188d0d433",
+      "api_version": 1,
+      "mohobot_version": ">=0.1.0",
+      "license": "MIT",
+      "tags": [
+        "image-generation",
+        "drawing",
+        "gif",
+        "video",
+        "selfie"
+      ],
+      "updated_at": "2026-12-03"
     }
   }
 }
