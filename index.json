@@ -2,18 +2,18 @@
   "$meta": {
     "schema_version": 1,
     "name": "mohobot-plugin-index",
-    "updated_at": "2026-11-21"
+    "updated_at": "2026-12-06"
   },
   "plugins": {
     "CarefreeSongs712/relationship": {
       "author": "CarefreeSongs712",
       "name": "relationship",
       "display_name": "关系管理",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "QQ 好友与群聊管理、入群/好友申请审批、通知处理",
       "repo": "https://github.com/CarefreeSongs712/mohobot-plugin-relationship",
-      "download_url": "https://github.com/CarefreeSongs712/mohobot-plugin-relationship/releases/download/v1.0.0/relationship-1.0.0.zip",
-      "sha256": "563b1639970540334c2b6bbf07405c61bda42d0c9004826cc70c9b2300437ecf",
+      "download_url": "https://github.com/CarefreeSongs712/mohobot-plugin-relationship/releases/download/v1.0.1/relationship-1.0.1.zip",
+      "sha256": "3e88388837d5921794cc97bf77e1ea5c2511a07c2d525612c71bcbd22f046cce",
       "api_version": 1,
       "mohobot_version": ">=0.1.0",
       "license": "AGPL-3.0",
@@ -22,7 +22,7 @@
         "admin",
         "approval"
       ],
-      "updated_at": "2026-11-21"
+      "updated_at": "2026-12-06"
     },
     "CarefreeSongs712/praise": {
       "author": "CarefreeSongs712",
