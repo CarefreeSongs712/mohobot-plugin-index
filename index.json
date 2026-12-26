@@ -250,6 +250,25 @@
         "selfie"
       ],
       "updated_at": "2026-12-03"
+    },
+    "CarefreeSongs712/group_control": {
+      "author": "CarefreeSongs712",
+      "name": "group_control",
+      "display_name": "群组控管",
+      "version": "1.0.2",
+      "description": "按群配置 LLM 排除群与完全禁用 Bot 的群",
+      "repo": "https://github.com/CarefreeSongs712/mohobot-plugin-group_control",
+      "download_url": "https://github.com/CarefreeSongs712/mohobot-plugin-group_control/releases/download/v1.0.2/group_control-1.0.2.zip",
+      "sha256": "3ce5af7ff5371dfb53ffa210f5b3f4aa688b95aa27529191a652f422b27afa55",
+      "api_version": 1,
+      "mohobot_version": ">=0.1.0",
+      "license": "MIT",
+      "tags": [
+        "group",
+        "moderation",
+        "control"
+      ],
+      "updated_at": "2026-12-26"
     }
   }
 }
